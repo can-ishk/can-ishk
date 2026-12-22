@@ -11,8 +11,6 @@ Curious builder at heart, Software Engineer at **ION Group** by day. Building **
 
 🛠️ **Stack:** Java 17 · Quarkus · Kafka · Kubernetes · Postgres · TypeScript · Angular · JavaScript · Python · C++ · Go · Next.js · React 
 
-🔭 **Building:** Samsa, a Kafka-protocol-compatible log broker
-
 📖 **Reading:** *Designing Data-Intensive Applications* by Martin Kleppmann
 
 🎓 B.Tech. CSE, Shiv Nadar University '24
