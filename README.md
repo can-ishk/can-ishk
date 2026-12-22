@@ -10,4 +10,4 @@ Curious builder at heart, Software Engineer at **ION Group** by day. Building **
 
 🎓 B.Tech. CSE, Shiv Nadar University '24
 
-📫 Reach me: [LinkedIn](https://www.linkedin.com/in/kanishk-chathley/) · [Email](mailto:contact@canishk.me)
+📫 Reach me: [LinkedIn](https://www.linkedin.com/in/kanishk-chathley/) · [Email](mailto:reach.kanishk.chathley@gmail.com)
